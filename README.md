@@ -1,4 +1,4 @@
-# HQS Tracker
+# Holistic Quantified-Self (HQS) Tracker
 
 HQS Tracker is a data-collection toolkit for lifelogging experiments. It consists of two independent Android apps:
 
